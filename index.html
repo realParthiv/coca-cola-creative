@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>coca-cola-creative</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <canvas id="animationCanvas" style="position:fixed; top:0; left:0; width:100%; height:100%; z-index:1;"></canvas>
+  
+  <nav class="glass-nav">
+    <h1>coca-cola-creative</h1>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main style="position: relative; z-index: 2;">
+    <section id="hero" class="section-header">
+      <h2>coca-cola-creative</h2>
+      <p>Experience the journey.</p>
+      <button class="cta-button">Explore</button>
+    </section>
+
+    <section id="about" class="section-header">
+      <h2>About</h2>
+      <div class="glass-card about-card">
+        <p>Discover our story and the cinematic experience we bring to you. Everything is built with precision and care.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section-header">
+      <h2>Features & Variants</h2>
+      <div class="variants-grid">
+        <div class="variant-card glass-card feature-item">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Fast</h3>
+          <p>Lightning fast performance.</p>
+        </div>
+        <div class="variant-card glass-card feature-item">
+          <i class="fa-solid fa-shield"></i>
+          <h3>Secure</h3>
+          <p>Top tier security built-in.</p>
+        </div>
+        <div class="variant-card glass-card feature-item">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h3>Beautiful</h3>
+          <p>Stunning cinematic visuals.</p>
+        </div>
+      </div>
+      
+      <div class="nutrition-grid" style="margin-top: 2rem;">
+         <div class="glass-card feature-item">Details 1</div>
+         <div class="glass-card feature-item">Details 2</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-header">
+      <h2>Contact Us</h2>
+      <div class="glass-card">
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <button type="submit" class="cta-button">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer style="position: relative; z-index: 2;" class="glass-nav">
+    <p>&copy; 2026 coca-cola-creative. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
