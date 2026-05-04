@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "site_name": "coca-cola-creative",
+    "subject": "Coca-Cola Brand Portfolio",
+    "about_summary": "Showcasing high-energy global brand campaigns and the iconic taste of Coca-Cola. Dedicated to delivering refreshing marketing experiences and world-class creative storytelling.",
+    "email": "contact@coca-cola.com"
+  },
+  "theme": {
+    "mood": "vibrant",
+    "primary_color": "#F40009",
+    "font_display": "Montserrat",
+    "font_body": "Open Sans"
+  },
+  "pages": [
+    "index",
+    "about",
+    "work",
+    "contact"
+  ],
+  "featured_work": [
+    {
+      "title": "Global Refreshment Campaign",
+      "description": "A high-energy marketing initiative showcasing the signature taste and global reach of Coca-Cola."
+    }
+  ],
+  "social_links": [
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/cocacola"
+    }
+  ]
+}
